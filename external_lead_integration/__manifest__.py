@@ -1,3 +1,9 @@
+# Copyright (c) 2026 IA-PROP (I.A-PROP SPA, Chile) <contacto@ia-prop.com>. All rights reserved.
+# Originally designed and developed by Victor Bastías Escobar <victor.bastiasescobar@gmail.com> (https://vicbas.com).
+# All economic rights over this module were assigned to IA-PROP (https://ia-prop.com) in November 2026.
+# Authorship attribution to Victor Bastías Escobar is permanent and may not be removed.
+# See COPYRIGHT.md for the full copyright and intellectual property notice.
+
 # Odoo __manifest__.py is a bare dict literal (read via ast.literal_eval);
 # the "unused expression" warning is an unavoidable false positive.
 # pyright: reportUnusedExpression=false
@@ -45,10 +51,10 @@ Legacy plaintext keys (pre-hardening) are migrated lazily to a hash on their
 first successful request. The endpoint should always sit behind a reverse
 proxy with rate limiting and abuse protection (e.g. reCAPTCHA) at the edge.
 """,
-  "author": "Victor Bastías Escobar",
-  "website": "https://vicbas.com",
-  "support": "contacto@vicbas.com",
-  "maintainer": "Victor Bastías Escobar",
+  'author': 'Victor Bastías Escobar <victor.bastiasescobar@gmail.com> (https://vicbas.com)',
+  'website': 'https://ia-prop.com',
+  'support': 'contacto@ia-prop.com',
+  'maintainer': 'IA-PROP — I.A-PROP SPA, Chile <contacto@ia-prop.com> (https://ia-prop.com)',
   "license": "LGPL-3",
   "depends": [
     "base",
