@@ -73,13 +73,12 @@ jobs:
           echo "🚀 Deploying $MODULE_NAME to $ENVIRONMENT across all VMs"
 
           # Discover VMs with a 'domain' label (indicates Odoo instance).
-          # erp-app-01 is EXCLUDED on purpose: it is a separate ERP instance
-          # that does not host this module and has no GitHub SSH key, so the
-          # deploy_module.sh clone always fails there and turns the workflow
-          # red for no real reason. This module only deploys to odoo-app-01.
+          # erp-app-01 (erp.ia-prop.com, container ia_prop_rs) rejoined the shared
+          # module deploy on 2026-11-23: deploy_module.sh no longer early-exits
+          # there, so it is deployed like any other labelled VM.
           VMS=$(gcloud compute instances list \
             --project=odoo-ia-prop-com \
-            --filter="status=RUNNING AND labels.domain:* AND name!=erp-app-01" \
+            --filter="status=RUNNING AND labels.domain:*" \
             --format="value(name,zone)" \
             --quiet)
 
