@@ -27,13 +27,6 @@ dist/
 /.idea/
 /.venv/
 venv/
-/odd/
-/design/
-/openspec/
-/CLAUDE.md
-/AGENTS.md
-/GEMINI.md
-/CONTEXTO_VIVO.md
 __pycache__/
 *.pyc
 *.pyo
